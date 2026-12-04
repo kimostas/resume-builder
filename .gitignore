@@ -12,3 +12,8 @@ wheels/
 *.db
 .vscode/*
 !.vscode/settings.json
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
